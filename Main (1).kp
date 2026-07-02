@@ -1,0 +1,24 @@
+iniciar-programa
+	define-nueva-instruccion media-vuelta como 
+    inicio
+     gira-izquierda; 
+     gira-izquierda;
+    fin;
+   define-nueva-instruccion desplazar como
+    inicio
+     repetir 3 veces
+    inicio
+     avanza; 
+    fin;
+     fin;
+    
+   inicia-ejecucion
+     {jamileth ocampo madrigal}
+      desplazar;
+      coge-zumbador;
+      media-vuelta;
+      desplazar;
+      deja-zumbador;
+         apagate;
+      termina-ejecucion
+finalizar-programa
